@@ -1,0 +1,5 @@
+{
+  "name": "DocuGenie AI",
+  "description": "Intelligent document editing and verification using Gemini models. Upload forms, request edits in natural language, and verify changes automatically.",
+  "requestFramePermissions": []
+}
